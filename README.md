@@ -40,46 +40,6 @@ recipes-app/
 ├── package.json
 └── README.md
 ```
-
----
-
-## Getting Started
-
-### 1. Clone & Install
-
-```bash
-git clone https://github.com/yourusername/recipes-app.git
-cd recipes-app
-npm install
-```
-
-### 2. Configure Environment
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env`:
-```env
-PORT=5000
-MONGO_URI=mongodb+srv://user:pass@cluster.mongodb.net/recipes_db
-NODE_ENV=development
-```
-
-### 3. Run
-
-```bash
-# Development (auto-restart)
-npm run dev
-
-# Production
-npm start
-```
-
-Server runs at **http://localhost:5000**
-
----
-
 ## API Endpoints
 
 | Method | Endpoint            | Description           |
@@ -105,19 +65,3 @@ Server runs at **http://localhost:5000**
 | `order`       | `?order=asc`         | Sort direction |
 
 ---
-
-## Deploying to Render
-
-1. Push code to GitHub
-2. Go to [render.com](https://render.com) → New → Web Service
-3. Connect GitHub repo
-4. Settings:
-   - **Build Command**: `npm install`
-   - **Start Command**: `node server.js`
-5. Add environment variables: `MONGO_URI`, `NODE_ENV=production`
-6. Deploy
-
----
-
-## License
-Open source — free to use and modify.
